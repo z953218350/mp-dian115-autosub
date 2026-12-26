@@ -1,0 +1,19 @@
+dian115:
+  base_url: "https://m.dian115.com"
+  api_key: "dys_replace_with_your_key"
+  sdk_module: "dian115_openapi_sdk"
+  checkin_mode: "lucky" # normal | lucky
+
+moviepilot:
+  url: "http://127.0.0.1:3000"
+  api_token: "replace_with_token"
+
+library:
+  strm_root: "/strm"
+
+policy:
+  prefer_4k: true
+  prefer_chn_sub: true
+  skip_paid_if_unlocked: true
+  max_points_per_sub: 10
+  max_points_per_run: 20
